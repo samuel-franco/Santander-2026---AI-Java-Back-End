@@ -149,4 +149,4 @@ Trilha de Aprendizado e Progresso.
 Desenvolvido com dedicação por **Samuel Franco**. Sinta-se à vontade para se conectar!
 
 * **GitHub:** [samuel-franco](https://github.com/samuel-franco)
-* **LinkedIn:** [samuel-franco](https://www.linkedin.com/in/samuelfrancodev/)
+* **LinkedIn:** [samuelfrancodev](https://www.linkedin.com/in/samuelfrancodev/)

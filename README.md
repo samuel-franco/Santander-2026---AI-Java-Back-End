@@ -1,4 +1,4 @@
-# Santander 2026 - AI Java Back-end
+# Bootcamp DIO - Santander 2026 - AI Java Back-End.
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
@@ -6,7 +6,7 @@
 ![DIO](https://img.shields.io/badge/DIO-000000?style=for-the-badge&logo=degreed&logoColor=white)
 ![Santander](https://img.shields.io/badge/Santander-EC0000?style=for-the-badge&logo=santander&logoColor=white)
 
-Repositório de estudos criado para documentar toda a minha jornada, códigos, anotações e projetos desenvolvidos ao longo do Bootcamp Santander 2026 - AI Java Back-end oferecido pela DIO.
+Repositório de estudos criado para documentar os códigos, anotações e projetos desenvolvidos ao longo do Bootcamp Santander 2026 - AI Java Back-end oferecido pela DIO.
 
 ---
 

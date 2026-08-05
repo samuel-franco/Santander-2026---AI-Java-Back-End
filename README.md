@@ -106,7 +106,7 @@ Este bootcamp foi desenhado para o aprendizado completo do desenvolvimento back-
 
 ## Autor
 
-Desenvolvido com dedicação por **Marcos Davi**. Sinta-se à vontade para se conectar!
+Desenvolvido com dedicação por **Samuel Franco**. Sinta-se à vontade para se conectar!
 
-* **GitHub:** [marcosdavidev](https://github.com/marcosdavidev)
-* **LinkedIn:** [marcosdavidev](https://linkedin.com/in/marcosdavidev)
+* **GitHub:** [samuel-franco](https://github.com/samuel-franco)
+* **LinkedIn:** [samuel-franco](https://www.linkedin.com/in/samuelfrancodev/)

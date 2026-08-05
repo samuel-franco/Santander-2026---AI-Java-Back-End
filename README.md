@@ -32,9 +32,48 @@ Este bootcamp foi desenhado para o aprendizado completo do desenvolvimento back-
 
 ---
 
-## Trilha de Aprendizado e Progresso
+## 🎯 Conteúdos por Módulo
 
-> **Status do Bootcamp:** Em andamento | **Estudante:** Marcos Davi
+### Fundamentos Java 21
+
+| # | Tópico | Descrição |
+| :---: | :--- | :--- |
+| 1 | Fundamentos | Sintaxe, variáveis, operadores, entrada/saída |
+| 2 | Estruturas de Controle | If/else, switch, loops (for, while, do-while) |
+| 3 | POO | Classes, objetos, encapsulamento, construtores |
+| 4 | Herança & Polimorfismo | Superclasses, sobrescrita, classes abstratas |
+| 5 | Interfaces & Lambdas | Interfaces funcionais, expressões lambda, method reference |
+| 6 | Collections & Streams | List, Set, Map, Stream API, Optionals |
+
+### Spring Framework & Arquitetura
+
+| # | Tópico | Descrição |
+| :---: | :--- | :--- |
+| 7 | Spring Boot | APIs REST, injeção de dependências, JPA/Hibernate |
+| 8 | Spring Security | Autenticação, autorização, JWT, BCrypt |
+| 9 | Clean Architecture | Separação em camadas, use cases, DTOs |
+| 10 | OpenFeign | Consumo declarativo de APIs externas |
+
+### Inteligência Artificial
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+| Categoria | Tecnologias |
+| :--- | :--- |
+| **Linguagem** | Java 21 |
+| **Framework** | Spring Boot 3, Spring Data JPA, Spring Security |
+| **Integração** | OpenFeign, Apache HTTP Client |
+| **IA** | OpenAI Whisper API, Google Gemini API |
+| **Build** | Maven / Gradle |
+| **Banco de Dados** | H2 (dev), PostgreSQL (produção opcional) |
+| **Documentação** | OpenAPI 3 (Swagger) |
+| **Testes** | JUnit 5, Mockito |
+
+
+Trilha de Aprendizado e Progresso.
+> **Status do Bootcamp:** Em andamento | **Estudante:** Samuel Franco
 
 ### Módulo 1: Copilotos com IA no Desenvolvimento de Soluções
 
@@ -45,6 +84,7 @@ Este bootcamp foi desenhado para o aprendizado completo do desenvolvimento back-
 | Fundamentos da IA Moderna: Machine Learning, LLMs, IA Generativa e Agentes | Curso | 2h | Concluído |
 | Introdução à Engenharia de Prompts | Curso | 1h | Concluído |
 | Live de Lançamento Santander Bootcamp 2026 - 1º Semestre | Live | 1h | Concluído |
+
 
 ### Módulo 2: Fundamentos Para Começar a Programar em Java
 
